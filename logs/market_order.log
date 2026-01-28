@@ -1,4 +1,0 @@
-2026-01-28 10:10:50,781 | INFO | CLI started
-2026-01-28 10:10:50,781 | INFO | Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'price': None}
-2026-01-28 10:10:50,782 | WARNING | API keys not found. Client initialized in testnet-ready mode.
-2026-01-28 10:10:50,782 | ERROR | Order failed: Binance client not authenticated (missing API keys)
